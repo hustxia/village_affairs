@@ -24,6 +24,10 @@
 
 ---
 
+> **English**: Smart Village Affairs Management System — a full-stack admin platform for township and village governance in China. 12 business domains, 85 tables, 85 pages, built with Java 21, Spring Boot 3.2.5, MyBatis-Plus, MySQL 8, Vue 3, Vite and Element Plus. Includes endpoint-level authorization, approval workflows, operation audit and Excel export; the codebase was generated end-to-end with Majiang CodeGen.
+
+<!-- 搜索关键词：智慧村务 村务管理系统 乡村数字化 村务公开 网格管理 三资管理 党建 矛盾调解 便民服务 Java 21 Spring Boot 3 Vue 3 MyBatis-Plus MySQL 全栈源码 毕业设计 开源项目 village affairs management system rural governance smart village java spring boot vue3 graduation project -->
+
 ## 这个项目解决什么
 
 村务系统的难点不在「做个增删改查」，而在于业务面太散：人口户籍、房屋土地、网格治理、党建、三务公开、矛盾调解、集体三资、便民服务、人居环境、任务督办、决策分析，每个口子都有自己的台账和报表。大多数开源后台只给脚手架，业务全靠自己填。
